@@ -1,0 +1,1 @@
+# Condensatori-in-serie-e-in-parallelo
